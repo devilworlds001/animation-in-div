@@ -1,0 +1,30 @@
+<html>
+<head>
+<title></title>
+<style>
+#box
+{
+height:100px;
+width:100px;
+background-color:pink;
+animation-name:box;
+animation-duration:5s;
+position:relative;
+animation-iteration-count:infinite;
+}
+@keyframes box
+{
+0%{left:0; top:0; background-color:pink;}
+25%{left:100px; top:0; background-color:aqua;}
+50%{left:100px; top:100px; background-color:red;}
+75%{left:0; top:100px; background-color:purple;}
+100%{left:0; top:0; background-color:orange;}
+
+}
+
+</style>
+</head>
+<body>
+<div id="box">this is div</div>
+</body>
+</html>
